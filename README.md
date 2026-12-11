@@ -17,7 +17,7 @@ I build production AI systems: agentic LLM apps with evals and human approval, r
 |---|---|---|
 | [**Support Copilot**](https://github.com/Rajdeep-Nayak/agentic-support-copilot) | LangGraph agent + MCP tool server that answers policy questions with citations and acts on orders | Hybrid RAG (pgvector + Postgres full-text, RRF, cross-encoder rerank): **0.85 hit@1 / 0.91 MRR@5** on 96 questions · human-in-the-loop approvals · CI eval gate with LLM-as-judge · OpenTelemetry, Prometheus, Grafana |
 | [**fraudguard**](https://github.com/Rajdeep-Nayak/CreditCard-Fraud-detection) | Credit-card fraud detection built like a product ([live demo](https://creditcard-fraud-detection-7jjggtjcmbbgr99ckpcbde.streamlit.app)) | LightGBM + Optuna, calibrated · **PR-AUC 0.79, 92 % precision** on an unseen time window · cost-based threshold · SHAP · drift monitoring · MLflow · FastAPI · Docker · CI |
-| [**AI Research Agent**](https://github.com/Rajdeep-Nayak/AI-Research-agent) | Multi-agent research assistant that writes cited reports | LangGraph planning · hybrid RAG over ChromaDB + live web search · human-in-the-loop checkpoints · FastAPI + Streamlit |
+| [**AI Research Agent**](https://github.com/Rajdeep-Nayak/AI-Research-agent) | Deep-research agent that writes cited reports | LangGraph `interrupt()` for clarifying questions and plan approval · parallel research per sub-question (`Send`) over local docs + web · reviewer loop for gaps · citations verified in code · FastAPI, Streamlit, CI |
 
 ### 🧰 Stack
 
